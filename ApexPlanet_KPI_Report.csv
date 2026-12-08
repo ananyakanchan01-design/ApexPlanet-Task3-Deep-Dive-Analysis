@@ -1,0 +1,6 @@
+KPI,Value,Business Rationale
+Total Revenue,139399439.65,Measures overall sales performance
+Total Transaction Records,1000.0,Measures total recorded sales activity
+Average Sales per Record,139399.43965000001,Measures average revenue per sales record
+Total Units Sold,5435.0,Measures total product demand
+Repeat Customer Rate,5.4910242872228086,Measures customer retention and loyalty
